@@ -5,6 +5,7 @@
 ### Overview
 This system uses Sentence-BERT embeddings to:
 - Find similar past issues for new customer problems
+- 
 - Cluster support tickets into semantic groups  
 - Provide confidence scores for recommendations
 - Simulate real-time streaming processing
